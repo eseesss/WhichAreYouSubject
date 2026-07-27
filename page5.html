@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>Какой ты предмет матмеха:</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <script src="count.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="content" style="flex: 1">
+      <h1>Вопрос 4 из 7</h1>
+      <div class="question" data-question="1">
+        <img src="styl.jpg" class="Img" />
+        <p class="StartQuestion">Ваш style?</p>
+
+        <div class="options-grid">
+          <input type="radio" name="q4" value="ofice" id="q4_ofice" />
+          <label for="q4_ofice">
+            Офисная сирена
+            <img src="of.jpg" width="150" />
+          </label>
+
+          <input type="radio" name="q4" value="old" id="q4_old" />
+          <label for="q4_old">
+            Old money
+            <img src="old.jpg" width="150" />
+          </label>
+
+          <input type="radio" name="q4" value="school" id="q4_school" />
+          <label for="q4_school">
+            School vibe
+            <img src="sch.jpg" width="150" />
+          </label>
+
+          <input type="radio" name="q4" value="street" id="q4_street" />
+          <label for="q4_street">
+            Street
+            <img src="srt.jpg" width="150" />
+          </label>
+
+          <input type="radio" name="q4" value="cozy" id="q4_cozy" />
+          <label for="q4_cozy">
+            Cozy
+            <img src="cozy.jpg" width="150" />
+          </label>
+
+          <input type="radio" name="q4" value="messy" id="q4_messy" />
+          <label for="q4_messy">
+            Messy girl
+            <img src="mess.jpg" width="150" />
+          </label>
+        </div>
+      </div>
+
+      <button onclick="get_sub_for_ans('q4', 'page6.html')" class="Button2">
+        Тык!
+      </button>
+    </div>
+    <h5 class="EndOfPage2">Коши в деле</h5>
+  </body>
+</html>

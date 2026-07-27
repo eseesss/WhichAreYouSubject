@@ -1,0 +1,397 @@
+body {
+  background-color: #fed0df;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 1rem;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.content {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 0.5rem;
+}
+
+h1 {
+  position: relative;
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(2rem, 6vw, 3rem);
+  text-align: center;
+  margin-top: clamp(2rem, 9vw, 3rem);
+  word-wrap: break-word;
+}
+
+.Quote {
+  margin-right: clamp(0rem, 3vw, 4rem);
+  margin-left: clamp(2rem, 5vw, 6rem);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1rem, 3vw, 2rem);
+  max-width: min(600px, 90%);
+  text-align: right;
+}
+
+.author {
+  display: block;
+  margin-top: 0.5rem;
+  color: rgb(41, 40, 40);
+  font-family: "Snell Roundhand", cursive;
+  font-size: clamp(1.1rem, 1.8vw, 1.8rem);
+}
+
+.MainText {
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(1rem, 4vw, 1.5rem);
+  max-width: min(70rem, 90%);
+  word-wrap: break-word;
+}
+
+.MainPhoto {
+  width: clamp(14rem, 20vw, 30rem);
+  border-radius: 2rem;
+  box-shadow: 0rem 0.2rem 0.2rem 0rem;
+  margin-bottom: clamp(2rem, 3vw, 4rem);
+  max-width: 100%;
+  height: auto;
+}
+
+.name-input {
+  border-radius: 3.5rem;
+  border: 0.15rem solid #01579b;
+  background-color: #a0e1ff;
+  display: block;
+  margin: 0 auto;
+  width: clamp(12rem, 15vw, 16rem);
+  height: 2rem;
+  padding: 0.4rem;
+  font-size: 1.4rem;
+  padding-left: 1.4rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  max-width: 90%;
+}
+
+.Button {
+  background-color: #81d4fa;
+  border-radius: 10px;
+  border: none;
+  margin-top: 1rem;
+  width: clamp(6rem, 8vw, 9rem);
+  height: clamp(2.5rem, 4vw, 5rem);
+  padding: 0.8px;
+  text-align: center;
+  font-weight: bold;
+  color: #01579b;
+  font-size: clamp(1.3rem, 5vw, 1.5rem);
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: none;
+  transition: all 0.4s;
+}
+
+.Button:hover {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 5px #01579b;
+}
+
+.EndOfPage {
+  margin-top: 0.5rem;
+  color: rgb(98, 98, 98);
+  letter-spacing: 1.8px;
+  font-size: clamp(1rem, 3vw, 1.5rem);
+}
+
+.Img {
+  display: block;
+  width: clamp(12rem, 20vw, 30rem);
+  border-radius: 2rem;
+  margin: 0 auto;
+  margin-top: 0rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.StartQuestion {
+  margin-top: 2rem;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(1rem, 4vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: 1.6px;
+  word-wrap: break-word;
+  padding: 0 0.5rem;
+}
+
+.AnswerOptions {
+  font-size: clamp(1rem, 4vw, 1.3rem);
+  font-family: "Courier New", Courier, monospace;
+  letter-spacing: 1.6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0rem auto;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 0.5rem;
+}
+
+.AnswerOptions input[type="radio"] {
+  display: none;
+}
+
+.AnswerOptions label {
+  display: block;
+  background-color: #81d4fa;
+  border: 0.15rem solid #01579b;
+  border-radius: 1.4rem;
+  padding: 0.7rem 1.7rem;
+  margin: 0.4rem auto;
+  cursor: pointer;
+  width: 100%;
+  max-width: 18.7rem;
+  min-width: 12.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  word-wrap: break-word;
+}
+
+.AnswerOptions input[type="radio"]:checked + label {
+  background-color: #005fa8;
+  color: white;
+  border-color: #ff69d2;
+  box-shadow: 0 0 0 3px #ff69d2;
+  transform: scale(1.05);
+}
+
+.Button2 {
+  display: block;
+  margin: 0.5rem auto 0 auto;
+  background-color: #81d4fa;
+  border-radius: 10px;
+  border: none;
+  width: clamp(6rem, 8vw, 10rem);
+  height: clamp(2.5rem, 4vw, 6rem);
+  padding: 0.8px;
+  text-align: center;
+  font-weight: bold;
+  color: #01579b;
+  font-size: clamp(1.3rem, 5vw, 1.5rem);
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: none;
+  transition: all 0.4s;
+}
+
+.Button2:hover {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 5px #01579b;
+}
+
+.AnswerOptionsLong {
+  font-size: clamp(1rem, 4vw, 1.3rem);
+  font-family: "Courier New", Courier, monospace;
+  letter-spacing: 1.6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0rem auto;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 0.5rem;
+}
+
+.AnswerOptionsLong input[type="radio"] {
+  display: none;
+}
+
+.AnswerOptionsLong label {
+  display: block;
+  background-color: #81d4fa;
+  border: 0.15rem solid #01579b;
+  border-radius: 1.4rem;
+  padding: 0.7rem 1.7rem;
+  margin: 0.4rem auto;
+  cursor: pointer;
+  width: 100%;
+  max-width: 25rem;
+  min-width: 15rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  word-wrap: break-word;
+}
+
+.AnswerOptionsLong input[type="radio"]:checked + label {
+  background-color: #005fa8;
+  color: white;
+  border-color: #ff69d2;
+  box-shadow: 0 0 0 3px #ff69d2;
+  transform: scale(1.05);
+}
+
+.EndOfPage2 {
+  margin-top: 0.3rem;
+  color: rgb(98, 98, 98);
+  letter-spacing: 1.8px;
+  font-size: clamp(0.5rem, 3vw, 1rem);
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 0.5rem;
+}
+
+.options-grid input[type="radio"] {
+  display: none;
+}
+
+.options-grid label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #81d4fa;
+  border: 0.15rem solid #01579b;
+  border-radius: 1.4rem;
+  padding: 0.7rem 1.7rem;
+  cursor: pointer;
+  text-align: center;
+  font-family: "Courier New", Courier, monospace;
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: bold;
+  color: #01579b;
+  transition: all 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+  word-wrap: break-word;
+}
+
+.options-grid label img {
+  margin-top: 0.5rem;
+  border-radius: 0.8rem;
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+}
+
+.options-grid input[type="radio"]:checked + label {
+  background-color: #005fa8;
+  color: white;
+  border-color: #ff69d2;
+  box-shadow: 0 0 0 3px #ff69d2;
+  transform: scale(1.05);
+}
+
+@media (max-width: 500px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    gap: 0.8rem;
+  }
+
+  .options-grid label {
+    padding: 0.5rem 1rem;
+  }
+
+  .options-grid label img {
+    max-width: 120px;
+  }
+
+  .AnswerOptions label,
+  .AnswerOptionsLong label {
+    min-width: auto;
+    max-width: 100%;
+    width: 100%;
+    padding: 0.7rem 1rem;
+  }
+
+  .AnswerOptionsLong label {
+    min-width: auto;
+    max-width: 100%;
+  }
+}
+
+.youres {
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  word-wrap: break-word;
+  padding: 0 0.5rem;
+}
+
+.imgres {
+  display: block;
+  width: clamp(200px, 10vw, 350px);
+  border-radius: 2rem;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.subject {
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  font-size: clamp(1rem, 6vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  word-wrap: break-word;
+  padding: 0 0.5rem;
+}
+
+.ResualtText {
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  font-size: clamp(1rem, 6vw, 1.2rem);
+  width: 100%;
+  max-width: 37rem;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  word-wrap: break-word;
+  line-height: 1.6;
+}
+
+.ButtonRes {
+  display: block;
+  margin: 0.5rem auto 0 auto;
+  background-color: #f06292;
+  border-radius: 10px;
+  border: none;
+  width: clamp(11rem, 8vw, 15rem);
+  height: clamp(3rem, 4vw, 6rem);
+  padding: 0.8px;
+  text-align: center;
+  font-weight: bold;
+  color: black;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-family: "Courier New", Courier, monospace;
+  text-decoration: none;
+  transition: all 0.4s;
+}
+
+.ButtonRes:hover {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 5px #01579b;
+}
+
+.result-card {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 0 0.5rem;
+  box-sizing: border-box;
+}

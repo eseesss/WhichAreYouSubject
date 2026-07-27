@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>Какой ты предмет матмеха:</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <script src="count.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="content" style="flex: 1">
+      <h1>Вопрос 3 из 7</h1>
+      <div class="question" data-question="1">
+        <img src="film.jpg" class="Img" />
+        <p class="StartQuestion">Какой Ваш любимый жанр фильмов?</p>
+
+        <div class="AnswerOptions">
+          <input type="radio" name="q3" value="scienpop" id="q3_scienpop" />
+          <label for="q3_scienpop">Науч-поп</label>
+
+          <input type="radio" name="q3" value="action" id="q3_action" />
+          <label for="q3_action">Боевик</label>
+
+          <input type="radio" name="q3" value="fantasy" id="q3_fantasy" />
+          <label for="q3_fantasy">Фэнтэзи</label>
+
+          <input type="radio" name="q3" value="satire" id="q3_satire" />
+          <label for="q3_satire">Сатира</label>
+
+          <input type="radio" name="q3" value="war" id="q3_war" />
+          <label for="q3_war">Военные</label>
+
+          <input type="radio" name="q3" value="docum" id="q3_docum" />
+          <label for="q3_docum">Документальные</label>
+        </div>
+      </div>
+
+      <button onclick="get_sub_for_ans('q3', 'page5.html')" class="Button2">
+        Тык!
+      </button>
+    </div>
+    <h5 class="EndOfPage2">Коши в деле</h5>
+  </body>
+</html>

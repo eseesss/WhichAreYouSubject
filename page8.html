@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>Какой ты предмет матмеха:</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <script src="count.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="content" style="flex: 1">
+      <h1>Вопрос 7 из 7</h1>
+      <div class="question" data-question="7">
+        <img src="int.jpg" class="Img" />
+        <p class="StartQuestion">Решите интеграл:</p>
+
+        <div class="AnswerOptionsLong">
+          <input type="radio" name="q7" value="wrong1" id="q7_wrong1" />
+          <label for="q7_wrong1">
+            \( \ln|1 - x^2| \cdot \arcsin x + C \)
+          </label>
+
+          <input type="radio" name="q7" value="wrong2" id="q7_wrong2" />
+          <label for="q7_wrong2">
+            \( \frac{x \arcsin x}{\sqrt{1 - x^2}} + C \)
+          </label>
+
+          <input type="radio" name="q7" value="correct" id="q7_correct" />
+          <label for="q7_correct">
+            \( \frac{\arcsin x}{\sqrt{1 - x^2}} + \frac{1}{2} \ln \frac{1 - x}{1
+            + x} + C \)
+          </label>
+
+          <input type="radio" name="q7" value="wrong3" id="q7_wrong3" />
+          <label for="q7_wrong3"> \( \frac{\arctan^2 x}{2} + C \) </label>
+
+          <input type="radio" name="q7" value="wrong4" id="q7_wrong4" />
+          <label for="q7_wrong4">
+            \( \sqrt{1 - x^2} \cdot \arcsin x + C \)
+          </label>
+
+          <input type="radio" name="q7" value="wrong5" id="q7_wrong5" />
+          <label for="q7_wrong5">
+            \( e^{\arcsin x} \cdot \sqrt{1 - x^2} + C \)
+          </label>
+        </div>
+      </div>
+
+      <button onclick="get_sub_for_ans('q7', 'res.html')" class="Button2">
+        Тык!
+      </button>
+    </div>
+    <h5 class="EndOfPage2">Коши в деле</h5>
+  </body>
+</html>

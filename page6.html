@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <title>Какой ты предмет матмеха:</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <script src="count.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="content" style="flex: 1">
+      <h1>Вопрос 5 из 7</h1>
+      <div class="question" data-question="1">
+        <img src="soul.jpg" class="Img" />
+        <p class="StartQuestion">Ваш соулмэйт:</p>
+
+        <div class="AnswerOptions">
+          <input type="radio" name="q5" value="vany" id="q5_vany" />
+          <label for="q5_vany">Ваня Дмитриенко</label>
+
+          <input type="radio" name="q5" value="gaus" id="q5_gaus" />
+          <label for="q5_gaus">Гаусс</label>
+
+          <input type="radio" name="q5" value="krus" id="q5_krus" />
+          <label for="q5_krus">Крузенштерн</label>
+
+          <input type="radio" name="q5" value="vsots" id="q5_vsots" />
+          <label for="q5_vsots">Высоцкий</label>
+
+          <input type="radio" name="q5" value="kosh" id="q5_kosh" />
+          <label for="q5_kosh">Коши</label>
+
+          <input type="radio" name="q5" value="papa" id="q5_papa" />
+          <label for="q5_papa">Ковалевская</label>
+        </div>
+      </div>
+
+      <button onclick="get_sub_for_ans('q5', 'page7.html')" class="Button2">
+        Тык!
+      </button>
+    </div>
+    <h5 class="EndOfPage2">Коши в деле</h5>
+  </body>
+</html>
